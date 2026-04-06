@@ -1,5 +1,4 @@
-Returns and Profitability Analysis
-## Tableau Dashboard
+## Returns and Profitability Analysis
 View the interactive dashboard here:  
 https://public.tableau.com/app/profile/cheyenne.quann/viz/ReturnsandProfitabilityAnalysis/Story
 
